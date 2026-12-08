@@ -1,1 +1,378 @@
 "mr" 
+import java.util.Scanner;
+
+public class Calculator {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        char again;
+
+        do {
+            System.out.print("أدخل الرقم الأول: ");
+            double num1 = input.nextDouble();
+
+            System.out.print("أدخل العملية (+ , - , * , / , %): ");
+            char op = input.next().charAt(0);
+
+            System.out.print("أدخل الرقم الثاني: ");
+            double num2 = input.nextDouble();
+
+            double result;
+
+            switch (op) {
+                case '+':
+                    result = num1 + num2;
+                    System.out.println("الناتج = " + result);
+                    break;
+                case '-':
+                    result = num1 - num2;
+                    System.out.println("الناتج = " + result);
+                    break;
+                case '*':
+                    result = num1 * num2;
+                    System.out.println("الناتج = " + result);
+                    break;
+                case '/':
+                    if (num2 == 0) {
+                        System.out.println("خطأ: لا يمكن القسمة على صفر");
+                    } else {
+                        result = num1 / num2;
+                        System.out.println("الناتج = " + result);
+                    }
+                    break;
+                case '%':
+                    if (num2 == 0) {
+                        System.out.println("خطأ: لا يمكن القسمة على صفر");
+                    } else {
+                        result = num1 % num2;
+                        System.out.println("الناتج = " + result);
+                    }
+                    break;
+                default:
+                    System.out.println("عملية غير صحيحة");
+            }
+
+            System.out.print("هل تريد حساب عملية أخرى؟ (y/n): ");
+            again = input.next().charAt(0);
+
+        } while (again == 'y' || again == 'Y');
+
+        System.out.println("تم إنهاء البرنامج.");
+        input.close();
+    }
+}
+
+
+import java.util.Scanner;
+
+public class Calculator {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        char again;
+
+        do {
+            System.out.print("أدخل الرقم الأول: ");
+            double num1 = input.nextDouble();
+
+            System.out.print("أدخل العملية (+ , - , * , / , %): ");
+            char op = input.next().charAt(0);
+
+            System.out.print("أدخل الرقم الثاني: ");
+            double num2 = input.nextDouble();
+
+            double result;
+
+            switch (op) {
+                case '+':
+                    result = num1 + num2;
+                    System.out.println("الناتج = " + result);
+                    break;
+                case '-':
+                    result = num1 - num2;
+                    System.out.println("الناتج = " + result);
+                    break;
+                case '*':
+                    result = num1 * num2;
+                    System.out.println("الناتج = " + result);
+                    break;
+                case '/':
+                    if (num2 == 0) {
+                        System.out.println("خطأ: لا يمكن القسمة على صفر");
+                    } else {
+                        result = num1 / num2;
+                        System.out.println("الناتج = " + result);
+                    }
+                    break;
+                case '%':
+                    if (num2 == 0) {
+                        System.out.println("خطأ: لا يمكن القسمة على صفر");
+                    } else {
+                        result = num1 % num2;
+                        System.out.println("الناتج = " + result);
+                    }
+                    break;
+                default:
+                    System.out.println("عملية غير صحيحة");
+            }
+
+            System.out.print("هل تريد حساب عملية أخرى؟ (y/n): ");
+            again = input.next().charAt(0);
+
+        } while (again == 'y' || again == 'Y');
+
+        System.out.println("تم إنهاء البرنامج.");
+        input.close();
+    }
+}
+
+
+import java.util.Scanner;
+
+public class Calculator {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        char again;
+
+        do {
+            System.out.print("أدخل الرقم الأول: ");
+            double num1 = input.nextDouble();
+
+            System.out.print("أدخل العملية (+ , - , * , / , %): ");
+            char op = input.next().charAt(0);
+
+            System.out.print("أدخل الرقم الثاني: ");
+            double num2 = input.nextDouble();
+
+            double result;
+
+            switch (op) {
+                case '+':
+                    result = num1 + num2;
+                    System.out.println("الناتج = " + result);
+                    break;
+                case '-':
+                    result = num1 - num2;
+                    System.out.println("الناتج = " + result);
+                    break;
+                case '*':
+                    result = num1 * num2;
+                    System.out.println("الناتج = " + result);
+                    break;
+                case '/':
+                    if (num2 == 0) {
+                        System.out.println("خطأ: لا يمكن القسمة على صفر");
+                    } else {
+                        result = num1 / num2;
+                        System.out.println("الناتج = " + result);
+                    }
+                    break;
+                case '%':
+                    if (num2 == 0) {
+                        System.out.println("خطأ: لا يمكن القسمة على صفر");
+                    } else {
+                        result = num1 % num2;
+                        System.out.println("الناتج = " + result);
+                    }
+                    break;
+                default:
+                    System.out.println("عملية غير صحيحة");
+            }
+
+            System.out.print("هل تريد حساب عملية أخرى؟ (y/n): ");
+            again = input.next().charAt(0);
+
+        } while (again == 'y' || again == 'Y');
+
+        System.out.println("تم إنهاء البرنامج.");
+        input.close();
+    }
+}
+
+
+import java.util.Scanner;
+
+public class Calculator {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        char again;
+
+        do {
+            System.out.print("أدخل الرقم الأول: ");
+            double num1 = input.nextDouble();
+
+            System.out.print("أدخل العملية (+ , - , * , / , %): ");
+            char op = input.next().charAt(0);
+
+            System.out.print("أدخل الرقم الثاني: ");
+            double num2 = input.nextDouble();
+
+            double result;
+
+            switch (op) {
+                case '+':
+                    result = num1 + num2;
+                    System.out.println("الناتج = " + result);
+                    break;
+                case '-':
+                    result = num1 - num2;
+                    System.out.println("الناتج = " + result);
+                    break;
+                case '*':
+                    result = num1 * num2;
+                    System.out.println("الناتج = " + result);
+                    break;
+                case '/':
+                    if (num2 == 0) {
+                        System.out.println("خطأ: لا يمكن القسمة على صفر");
+                    } else {
+                        result = num1 / num2;
+                        System.out.println("الناتج = " + result);
+                    }
+                    break;
+                case '%':
+                    if (num2 == 0) {
+                        System.out.println("خطأ: لا يمكن القسمة على صفر");
+                    } else {
+                        result = num1 % num2;
+                        System.out.println("الناتج = " + result);
+                    }
+                    break;
+                default:
+                    System.out.println("عملية غير صحيحة");
+            }
+
+            System.out.print("هل تريد حساب عملية أخرى؟ (y/n): ");
+            again = input.next().charAt(0);
+
+        } while (again == 'y' || again == 'Y');
+
+        System.out.println("تم إنهاء البرنامج.");
+        input.close();
+    }
+}
+
+
+import java.util.Scanner;
+
+public class Calculator {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        char again;
+
+        do {
+            System.out.print("أدخل الرقم الأول: ");
+            double num1 = input.nextDouble();
+
+            System.out.print("أدخل العملية (+ , - , * , / , %): ");
+            char op = input.next().charAt(0);
+
+            System.out.print("أدخل الرقم الثاني: ");
+            double num2 = input.nextDouble();
+
+            double result;
+
+            switch (op) {
+                case '+':
+                    result = num1 + num2;
+                    System.out.println("الناتج = " + result);
+                    break;
+                case '-':
+                    result = num1 - num2;
+                    System.out.println("الناتج = " + result);
+                    break;
+                case '*':
+                    result = num1 * num2;
+                    System.out.println("الناتج = " + result);
+                    break;
+                case '/':
+                    if (num2 == 0) {
+                        System.out.println("خطأ: لا يمكن القسمة على صفر");
+                    } else {
+                        result = num1 / num2;
+                        System.out.println("الناتج = " + result);
+                    }
+                    break;
+                case '%':
+                    if (num2 == 0) {
+                        System.out.println("خطأ: لا يمكن القسمة على صفر");
+                    } else {
+                        result = num1 % num2;
+                        System.out.println("الناتج = " + result);
+                    }
+                    break;
+                default:
+                    System.out.println("عملية غير صحيحة");
+            }
+
+            System.out.print("هل تريد حساب عملية أخرى؟ (y/n): ");
+            again = input.next().charAt(0);
+
+        } while (again == 'y' || again == 'Y');
+
+        System.out.println("تم إنهاء البرنامج.");
+        input.close();
+    }
+}
+
+import java.util.Scanner;
+
+public class Calculator {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        char again;
+
+        do {
+            System.out.print("أدخل الرقم الأول: ");
+            double num1 = input.nextDouble();
+
+            System.out.print("أدخل العملية (+ , - , * , / , %): ");
+            char op = input.next().charAt(0);
+
+            System.out.print("أدخل الرقم الثاني: ");
+            double num2 = input.nextDouble();
+
+            double result;
+
+            switch (op) {
+                case '+':
+                    result = num1 + num2;
+                    System.out.println("الناتج = " + result);
+                    break;
+                case '-':
+                    result = num1 - num2;
+                    System.out.println("الناتج = " + result);
+                    break;
+                case '*':
+                    result = num1 * num2;
+                    System.out.println("الناتج = " + result);
+                    break;
+                case '/':
+                    if (num2 == 0) {
+                        System.out.println("خطأ: لا يمكن القسمة على صفر");
+                    } else {
+                        result = num1 / num2;
+                        System.out.println("الناتج = " + result);
+                    }
+                    break;
+                case '%':
+                    if (num2 == 0) {
+                        System.out.println("خطأ: لا يمكن القسمة على صفر");
+                    } else {
+                        result = num1 % num2;
+                        System.out.println("الناتج = " + result);
+                    }
+                    break;
+                default:
+                    System.out.println("عملية غير صحيحة");
+            }
+
+            System.out.print("هل تريد حساب عملية أخرى؟ (y/n): ");
+            again = input.next().charAt(0);
+
+        } while (again == 'y' || again == 'Y');
+
+        System.out.println("تم إنهاء البرنامج.");
+        input.close();
+    }
+}
+
+
